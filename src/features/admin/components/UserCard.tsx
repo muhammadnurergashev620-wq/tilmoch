@@ -1,4 +1,3 @@
-// Yon menyu pastidagi karta: kirgan foydalanuvchi ismi va roli.
 import {useContext} from "react";
 import {AuthContext} from "../../common/contexts/AuthContext.ts";
 

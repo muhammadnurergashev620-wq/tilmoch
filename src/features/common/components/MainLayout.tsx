@@ -56,7 +56,6 @@ function Header() {
         ))}
       </nav>
       <div className="ml-auto flex items-center gap-4 text-[14.5px] font-bold">
-        {user && user.role !== 'STUDENT' && <NavLink to="/admin" className="bp-l text-[#15151A] underline underline-offset-4">Admin panel</NavLink>}
         {user && <span className="hidden sm:inline">{user.firstName} {user.lastName}</span>}
         <button type="button" onClick={logout}
                 className="bp-out h-[40px] cursor-pointer rounded-[10px] border-[1.5px] border-[#15151A] bg-transparent px-4 text-[14px] font-bold text-[#15151A]">

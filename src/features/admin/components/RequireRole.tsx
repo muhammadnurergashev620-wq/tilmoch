@@ -1,4 +1,3 @@
-// Foydalanuvchi roli ruxsat berilganlar ichida bo'lmasa boshqa sahifaga qaytaradi.
 import {useContext, type ReactNode} from "react";
 import {Navigate} from "react-router";
 import {AuthContext} from "../../common/contexts/AuthContext.ts";
